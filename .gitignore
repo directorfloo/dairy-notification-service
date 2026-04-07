@@ -31,3 +31,12 @@ build/
 
 ### VS Code ###
 .vscode/
+.application.properties/
+.env
+.idea
+.pom.xml
+.mvnw.cmd
+.mvn
+.HELP.md
+
+
